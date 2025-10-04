@@ -1,0 +1,59 @@
+main {
+  padding: 1em;
+  box-sizing: border-box;
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  grid-template-rows: 1fr;
+  grid-column-gap: 0px;
+  grid-row-gap: 0px;
+  gap: 1em;
+
+  > :first-child {
+    grid-area: 1 / 1 / 2 / 6;
+  }
+  > :last-child {
+    grid-area: 1 / 6 / 2 / 8;
+  }
+}
+
+#details {
+  display: flex;
+  flex-direction: column;
+  gap: 1em;
+}
+.container {
+  background-color: white;
+  border-radius: 0.5em;
+  padding: 1.5em;
+  position: relative;
+  box-sizing: border-box;
+
+  .input-group {
+    display: flex;
+    gap: 1em;
+    input {
+      width: 100%;
+      padding: 1em;
+      border-radius: 0.5em;
+      border: 1px solid #d1d5db;
+    }
+
+    #search {
+      background-color: green;
+    }
+  }
+
+  .error-message {
+    font-size: 0.8em;
+    color: red;
+    font-weight: normal;
+  }
+}
+
+/* Styles for screens 599px wide and down (e.g., smaller mobile phones) */
+@media (max-width: 599px) {
+  main {
+    display: flex;
+    flex-direction: column;
+  }
+}

@@ -1,0 +1,24 @@
+p,
+h2 {
+  color: rgb(58, 63, 82);
+  font-weight: bold;
+  font-size: larger;
+}
+
+button {
+  width: max-content;
+  background-color: rgb(216, 216, 216);
+  padding: 0.9em 2em;
+  border-radius: 0.5em;
+  border: 0 transparent;
+  font-weight: bold;
+  color: white;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 0.5em;
+  &:hover {
+    cursor: pointer;
+    filter: brightness(0.9);
+  }
+}

@@ -1,0 +1,45 @@
+#ip-details {
+  position: relative;
+  box-sizing: border-box;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  grid-template-rows: 1fr;
+  grid-column-gap: 0px;
+  grid-row-gap: 0px;
+
+  :first-child {
+    grid-area: 1 / 1 / 2 / 2;
+  }
+  :last-child {
+    grid-area: 1 / 2 / 2 / 3;
+  }
+}
+
+.detail-group {
+  display: inline;
+  min-width: 8em;
+  flex-shrink: 0;
+  padding-inline: 2em;
+  display: flex;
+  gap: 2em;
+  align-items: center;
+  justify-content: flex-start;
+  margin: 0;
+
+  label {
+    width: 10em;
+    color: grey;
+    font-weight: bold;
+  }
+  p {
+    margin-block: 0.5em;
+  }
+}
+
+/* Styles for screens 767px wide and down (e.g., tablets in portrait, mobile phones) */
+@media (max-width: 1344px) {
+  #ip-details {
+    display: flex;
+    flex-direction: column;
+  }
+}

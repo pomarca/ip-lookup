@@ -1,0 +1,31 @@
+header {
+  width: 100vw;
+  height: 10vh;
+  background-color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-width: 0;
+  border-style: solid;
+  border-color: #e5e7eb;
+  box-shadow: 0 0 #0000;
+
+  div {
+    display: flex;
+    align-items: center;
+    gap: 1em;
+    padding-inline: 1em;
+  }
+
+  img {
+    fill: blue;
+    height: 2.5em;
+  }
+
+  #copyright {
+    margin-inline: 1em;
+    color: grey;
+    font-weight: normal;
+    font-size: 1em;
+  }
+}

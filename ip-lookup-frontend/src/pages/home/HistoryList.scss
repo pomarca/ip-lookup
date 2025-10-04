@@ -1,0 +1,42 @@
+#history-list {
+  height: fit-content;
+  p {
+    color: grey;
+    font-weight: normal;
+  }
+  .history-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+
+    li {
+      cursor: pointer;
+      padding: 0.5em;
+      border-bottom: 1px solid #ddd;
+      transition: background 0.2s;
+      color: black;
+
+      &:hover {
+        background: #f5f5f5;
+      }
+    }
+  }
+
+  button {
+    background: #ef4444;
+    border: none;
+    padding: 1em;
+    border-radius: 4px;
+    margin-block: 1em;
+    cursor: pointer;
+    &:hover {
+      background: #dc2626;
+    }
+  }
+}
